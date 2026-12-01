@@ -1,0 +1,2 @@
+Model,Validation_MAE,Validation_RMSE,Validation_R2,Training_Time_Seconds,Best_Epoch,Training_Snapshots,Validation_Snapshots,Number_of_Nodes,Number_of_Edges,Number_of_Features
+GCN,0.022458315866866283,0.028443437139519027,-0.0010840735465429407,29.230304718017578,59,87,28,10,44,13
